@@ -1,6 +1,6 @@
-
-# Common problems that are common Lead Generation
 All companies whether B2B or B2C should have some kind of marketing plan and part of that plan will be the method by which they plan to generate leads. In reality, all companies regardless of their industry or sector will face similar problems that they are unable to produce enough leads to be long-term sustainable. However, don't worry we've provided you with the answers! We've compiled a list of some of the most frequently encountered issues in lead generation and some methods in how you can get them solved.
+
+https://ibb.co/DLjzz81
 
 ## Making a plan/cost
 The best starting point is the beginning. That's what we will start. Making a plan for how you will manage your marketing overall, and how it will impact your Lead Generation could be much more challenging than actually generating leads on their own. With the myriad of different social networks, different content channels, as well as knowing your audience it can be a challenge to start.
